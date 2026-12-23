@@ -23,7 +23,7 @@
     "chai": "^3.5.0",
     "codecov.io": "^0.1.6",
     "deep-extend": "^0.5.1",
-    "glob": "6.0.1",
+    "glob": "14.0.6",
     "grunt": "~1.4.0",
     "grunt-contrib-clean": "~2.0.0",
     "grunt-contrib-concat": "~1.0.1",
